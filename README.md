@@ -1,0 +1,2 @@
+# duka-managaer-full
+SHOPKEEPER
